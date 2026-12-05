@@ -1,0 +1,6 @@
+{
+  "name": "Pixel Frontier",
+  "description": "Isometric pixel-art survival adventure with 700+ block biomes, half-recessed water & lava physics, climbable giant canopy trees, 5-tier tools & weapons, 30+ collectible books, 30+ foods, 20 dynamic world structures with custom chests, 5-minute day/night weather hazards, and mobile-first pixel UI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
